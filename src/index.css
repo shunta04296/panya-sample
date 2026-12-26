@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* マウスで操作する幅の広い画面（PC）。電話番号の出し分けに使う */
+@custom-variant pc (@media (min-width: 48rem) and (hover: hover) and (pointer: fine));
+
+@theme {
+  --color-kinari: #FAF6EC;
+  --color-kinari-deep: #F1E9D8;
+  --color-kami: #FFFDF6;
+  --color-koge: #3F2E23;
+  --color-koge-soft: #6A5546;
+  --color-midori: #47624A;
+  --color-line: #D9CCB4;
+
+  /* 写真・地図の仮枠 */
+  --color-komugi: #EBD9B8;
+  --color-bata: #F0E0AE;
+  --color-kogashi: #E3C5A0;
+  --color-wakaba: #DDE0C6;
+
+  --font-maru: "Kiwi Maru", "Hiragino Maru Gothic ProN", "Yu Mincho", serif;
+  --font-sans: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-kinari font-sans text-base leading-[1.85] text-koge;
+    line-break: strict;
+    word-break: auto-phrase;
+    overflow-wrap: anywhere;
+  }
+  h1, h2, h3 {
+    @apply font-maru font-medium leading-snug;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-midori);
+    outline-offset: 3px;
+  }
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 68rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (min-width: 48rem) {
+    padding-inline: 2.5rem;
+  }
+}
