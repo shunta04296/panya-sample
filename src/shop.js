@@ -128,7 +128,7 @@ export const shop = {
           unit: "1斤",
           price: 340,
           featured: 3,
-          description: "毎日食べても飽きない、ほんのり甘い食パン。厚めに切って、トーストでどうぞ。",
+          description: "ほんのり甘く、\n毎日食べても飽きません。\n厚切りトーストでどうぞ。",
           photo: "",
         },
         { name: "食パン", unit: "2斤", price: 680 },
@@ -142,7 +142,7 @@ export const shop = {
           name: "メロンパン",
           price: 180,
           featured: 2,
-          description: "上のクッキー生地はさっくり、中はふんわり。甘さは控えめです。",
+          description: "さっくりした皮に、\nふんわりした生地。\n甘さは控えめです。",
           photo: "",
         },
         { name: "あんパン", price: 170 },
@@ -212,7 +212,7 @@ export const shop = {
     },
     {
       title: "売り切れ",
-      text: "パンがなくなったら、18時より前でも閉店します。夕方に来られる方は、取り置きが確実です。",
+      text: "パンがなくなると、18時より前でも閉店します。夕方のご来店には、取り置きをおすすめします。",
     },
   ],
 

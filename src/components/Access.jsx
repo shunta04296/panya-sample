@@ -24,8 +24,8 @@ const MapFrame = () =>
         </g>
         <circle cx="300" cy="235" r="11" fill="#47624A" />
       </svg>
-      <span className="absolute inset-x-0 top-[66%] text-center font-maru font-medium md:top-[64%]">
-        <span className="bg-wakaba px-2">地図</span>
+      <span className="absolute inset-x-0 top-[47%] -translate-y-1/2 text-center font-maru font-medium">
+        地図
       </span>
     </div>
   )

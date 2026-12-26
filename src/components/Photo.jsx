@@ -9,7 +9,7 @@ export default function Photo({ src, alt, tone = 'bg-komugi', className = '' }) 
       aria-label={`${alt}（写真は準備中）`}
       className={`flex w-full items-center justify-center ${tone} ${className}`}
     >
-      <span className="font-maru text-base font-medium text-koge-soft">Photo</span>
+      <span className="font-maru text-base font-medium text-koge">Photo</span>
     </div>
   )
 }

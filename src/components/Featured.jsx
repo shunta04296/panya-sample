@@ -38,7 +38,7 @@ export default function Featured() {
               key={item.name}
               className={`flex items-center gap-5 md:gap-7 ${i % 2 ? 'flex-row-reverse' : ''}`}
             >
-              <div className="w-[42%] shrink-0">
+              <div className="w-[36%] shrink-0 md:w-[42%]">
                 <Photo
                   src={item.photo}
                   alt={item.name}

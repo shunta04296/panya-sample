@@ -32,6 +32,10 @@
     word-break: auto-phrase;
     overflow-wrap: anywhere;
   }
+  /* shop.js の \n を改行として表示する */
+  #root {
+    white-space: pre-line;
+  }
   h1, h2, h3 {
     @apply font-maru font-medium leading-snug;
   }
